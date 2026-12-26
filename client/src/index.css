@@ -2,245 +2,117 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* =============================================
+   CHRISTMAS THEME
+   Crimson (backdrop) · WB Blue (primary)
+   Gold (sparkles) · Pine (gifts) · Snow (text)
+============================================= */
+
 :root {
-  /* =========================================
-     BASE
-  ========================================= */
-  --background: oklch(0.055 0.01 250);
-  --foreground: oklch(0.97 0.01 250);
+  /* BASE */
+  --background: oklch(0.42 0.165 25);
+  --foreground: oklch(0.98 0.008 80);
 
-  /* =========================================
-     CARDS / SURFACES
-  ========================================= */
-  --card: oklch(0.095 0.015 250);
-  --card-foreground: oklch(0.97 0.01 250);
+  /* CARDS / SURFACES */
+  --card: oklch(0.36 0.14 24);
+  --card-foreground: oklch(0.98 0.008 80);
+  --popover: oklch(0.31 0.12 23);
+  --popover-foreground: oklch(0.98 0.008 80);
 
-  --popover: oklch(0.08 0.015 250);
-  --popover-foreground: oklch(0.97 0.01 250);
-
-  /* =========================================
-     BRAND BLUE
-     ========================================= */
-  --primary: oklch(0.62 0.22 255);
+  /* BRAND BLUE (WB logo) */
+  --primary: oklch(0.54 0.21 260);
   --primary-foreground: oklch(1 0 0);
 
-  /* =========================================
-     SECONDARY
-  ========================================= */
-  --secondary: oklch(0.13 0.025 250);
-  --secondary-foreground: oklch(0.9 0.04 250);
+  /* SECONDARY: snow */
+  --secondary: oklch(0.96 0.012 80);
+  --secondary-foreground: oklch(0.38 0.15 25);
 
-  /* =========================================
-     MUTED
-  ========================================= */
-  --muted: oklch(0.12 0.018 250);
-  --muted-foreground: oklch(0.62 0.025 250);
+  /* MUTED */
+  --muted: oklch(0.32 0.11 24);
+  --muted-foreground: oklch(0.86 0.04 30);
 
-  /* =========================================
-     ACCENT BLUE
-  ========================================= */
-  --accent: oklch(0.2 0.07 255);
-  --accent-foreground: oklch(0.95 0.03 250);
+  /* ACCENT: gold */
+  --accent: oklch(0.84 0.15 85);
+  --accent-foreground: oklch(0.27 0.07 50);
 
-  /* =========================================
-     DESTRUCTIVE
-  ========================================= */
-  --destructive: oklch(0.62 0.22 25);
-  --destructive-foreground: oklch(1 0 0);
+  /* STATES (destructive is orange so it shows on red) */
+  --destructive: oklch(0.76 0.17 55);
+  --destructive-foreground: oklch(0.22 0.06 45);
+  --success: oklch(0.47 0.12 150);
+  --success-foreground: oklch(1 0 0);
 
-  /* =========================================
-     BORDERS / INPUTS
-  ========================================= */
-  --border: oklch(0.2 0.025 250);
-  --input: oklch(0.12 0.02 250);
+  /* FESTIVE EXTRAS */
+  --gold: oklch(0.84 0.15 85);
+  --pine: oklch(0.47 0.12 150);
+  --snow: oklch(0.98 0.008 80);
+  --santa: oklch(0.55 0.22 27);
 
-  --ring: oklch(0.62 0.22 255);
+  /* BORDERS / INPUTS */
+  --border: oklch(0.55 0.15 28);
+  --input: oklch(0.31 0.11 24);
+  --ring: oklch(0.84 0.15 85);
 
-  /* =========================================
-     CHARTS
-  ========================================= */
-  --chart-1: oklch(0.62 0.22 255);
-  --chart-2: oklch(0.55 0.2 260);
-  --chart-3: oklch(0.7 0.16 235);
-  --chart-4: oklch(0.48 0.18 270);
-  --chart-5: oklch(0.75 0.12 220);
+  /* CHARTS */
+  --chart-1: oklch(0.65 0.19 260);
+  --chart-2: oklch(0.84 0.15 85);
+  --chart-3: oklch(0.68 0.15 150);
+  --chart-4: oklch(0.96 0.012 80);
+  --chart-5: oklch(0.75 0.13 230);
 
-  /* =========================================
-     SIDEBAR
-  ========================================= */
-  --sidebar: oklch(0.045 0.01 250);
-  --sidebar-foreground: oklch(0.96 0.01 250);
-
-  --sidebar-primary: oklch(0.62 0.22 255);
+  /* SIDEBAR */
+  --sidebar: oklch(0.29 0.11 23);
+  --sidebar-foreground: oklch(0.97 0.01 80);
+  --sidebar-primary: oklch(0.54 0.21 260);
   --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.38 0.14 25);
+  --sidebar-accent-foreground: oklch(0.9 0.11 88);
+  --sidebar-border: oklch(0.43 0.13 26);
+  --sidebar-ring: oklch(0.84 0.15 85);
 
-  --sidebar-accent: oklch(0.12 0.035 255);
-  --sidebar-accent-foreground: oklch(0.92 0.05 255);
-
-  --sidebar-border: oklch(0.18 0.025 250);
-  --sidebar-ring: oklch(0.62 0.22 255);
-
-  /* =========================================
-     TYPOGRAPHY
-  ========================================= */
-  --font-sans: Inter, sans-serif;
+  /* TYPOGRAPHY */
+  --font-sans: Montserrat, sans-serif;
   --font-serif: Cinzel, serif;
-  --font-mono: JetBrains Mono, monospace;
+  --font-mono: "Fira Code", monospace;
 
-  /* =========================================
-     RADIUS
-  ========================================= */
-  --radius: 0.625rem;
+  --radius: 0.875rem;
 
-  /* =========================================
-     SHADOWS
-  ========================================= */
-  --shadow-x: 0px;
-  --shadow-y: 4px;
-  --shadow-blur: 20px;
-  --shadow-spread: -4px;
-
-  --shadow-opacity: 0.35;
-  --shadow-color: #000000;
-
-  --shadow-2xs: 0 2px 8px -4px rgb(0 0 0 / 0.25);
-
-  --shadow-xs: 0 3px 10px -4px rgb(0 0 0 / 0.3);
-
-  --shadow-sm: 0 4px 14px -4px rgb(0 0 0 / 0.35);
-
-  --shadow: 0 6px 20px -5px rgb(0 0 0 / 0.4);
-
-  --shadow-md: 0 8px 24px -6px rgb(0 0 0 / 0.45);
-
-  --shadow-lg: 0 12px 32px -8px rgb(0 0 0 / 0.5);
-
-  --shadow-xl: 0 18px 45px -10px rgb(0 0 0 / 0.55);
-
-  --shadow-2xl: 0 25px 60px -12px rgb(0 0 0 / 0.65);
+  /* SHADOWS (warm, not black) */
+  --shadow-2xs: 0 2px 8px -4px rgb(40 0 5 / 0.3);
+  --shadow-xs: 0 3px 10px -4px rgb(40 0 5 / 0.35);
+  --shadow-sm: 0 4px 14px -4px rgb(40 0 5 / 0.4);
+  --shadow: 0 6px 20px -5px rgb(40 0 5 / 0.45);
+  --shadow-md: 0 8px 24px -6px rgb(40 0 5 / 0.5);
+  --shadow-lg: 0 12px 32px -8px rgb(40 0 5 / 0.55);
+  --shadow-xl: 0 18px 45px -10px rgb(40 0 5 / 0.6);
+  --shadow-2xl: 0 25px 60px -12px rgb(40 0 5 / 0.7);
 
   --tracking-normal: 0.02em;
   --spacing: 0.25rem;
-
-  --letter-spacing: 0.01em;
 }
 
 /* =============================================
-   DARK THEME
+   DARK: Christmas Eve night
+   (only the values that differ from :root)
 ============================================= */
-
 .dark {
-  /* =========================================
-     BACKGROUND
-  ========================================= */
-  --background: oklch(0.035 0.008 250);
-  --foreground: oklch(0.98 0.005 250);
+  --background: oklch(0.17 0.055 22);
+  --card: oklch(0.23 0.08 23);
+  --popover: oklch(0.2 0.07 22);
 
-  /* =========================================
-     CARDS
-  ========================================= */
-  --card: oklch(0.085 0.015 250);
-  --card-foreground: oklch(0.98 0.005 250);
+  --primary: oklch(0.56 0.21 260);
 
-  /* =========================================
-     POPOVER
-  ========================================= */
-  --popover: oklch(0.075 0.015 250);
-  --popover-foreground: oklch(0.98 0.005 250);
+  --secondary: oklch(0.29 0.09 24);
+  --secondary-foreground: oklch(0.96 0.012 80);
 
-  /* =========================================
-     PRIMARY BLUE
-  ========================================= */
-  --primary: oklch(0.62 0.22 255);
-  --primary-foreground: oklch(1 0 0);
+  --muted: oklch(0.22 0.06 23);
+  --muted-foreground: oklch(0.76 0.045 30);
 
-  /* =========================================
-     SECONDARY
-  ========================================= */
-  --secondary: oklch(0.14 0.025 250);
-  --secondary-foreground: oklch(0.92 0.04 255);
+  --border: oklch(0.34 0.09 25);
+  --input: oklch(0.21 0.06 23);
 
-  /* =========================================
-     MUTED
-  ========================================= */
-  --muted: oklch(0.12 0.018 250);
-  --muted-foreground: oklch(0.62 0.025 250);
-
-  /* =========================================
-     ACCENT
-  ========================================= */
-  --accent: oklch(0.2 0.065 255);
-  --accent-foreground: oklch(0.96 0.02 250);
-
-  /* =========================================
-     DESTRUCTIVE
-  ========================================= */
-  --destructive: oklch(0.62 0.22 25);
-  --destructive-foreground: oklch(1 0 0);
-
-  /* =========================================
-     BORDERS
-  ========================================= */
-  --border: oklch(0.19 0.025 250);
-  --input: oklch(0.115 0.02 250);
-
-  --ring: oklch(0.62 0.22 255);
-
-  /* =========================================
-     CHARTS
-  ========================================= */
-  --chart-1: oklch(0.62 0.22 255);
-  --chart-2: oklch(0.55 0.2 260);
-  --chart-3: oklch(0.7 0.16 235);
-  --chart-4: oklch(0.48 0.18 270);
-  --chart-5: oklch(0.75 0.12 220);
-
-  /* =========================================
-     SIDEBAR
-  ========================================= */
-  --sidebar: oklch(0.045 0.01 250);
-  --sidebar-foreground: oklch(0.96 0.01 250);
-
-  --sidebar-primary: oklch(0.62 0.22 255);
-  --sidebar-primary-foreground: oklch(1 0 0);
-
-  --sidebar-accent: oklch(0.12 0.035 255);
-  --sidebar-accent-foreground: oklch(0.92 0.05 255);
-
-  --sidebar-border: oklch(0.17 0.025 250);
-  --sidebar-ring: oklch(0.62 0.22 255);
-
-  /* =========================================
-     SHADOWS
-  ========================================= */
-  --shadow-color: #000000;
-  --shadow-opacity: 0.45;
-
-  --shadow-2xs: 0 2px 8px -4px rgb(0 0 0 / 0.3);
-
-  --shadow-xs: 0 3px 10px -4px rgb(0 0 0 / 0.35);
-
-  --shadow-sm: 0 4px 14px -4px rgb(0 0 0 / 0.4);
-
-  --shadow: 0 6px 20px -5px rgb(0 0 0 / 0.45);
-
-  --shadow-md: 0 8px 24px -6px rgb(0 0 0 / 0.5);
-
-  --shadow-lg: 0 12px 32px -8px rgb(0 0 0 / 0.55);
-
-  --shadow-xl: 0 18px 45px -10px rgb(0 0 0 / 0.6);
-
-  --shadow-2xl: 0 25px 60px -12px rgb(0 0 0 / 0.7);
-
-  --font-sans: Inter, sans-serif;
-  --font-serif: Cinzel, serif;
-  --font-mono: JetBrains Mono, monospace;
-
-  --radius: 0.625rem;
-
-  --tracking-normal: 0.02em;
-  --spacing: 0.25rem;
-  --letter-spacing: 0.01em;
+  --sidebar: oklch(0.14 0.045 22);
+  --sidebar-accent: oklch(0.25 0.09 24);
+  --sidebar-border: oklch(0.28 0.075 24);
 }
 
 @theme inline {
@@ -260,6 +132,12 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-gold: var(--gold);
+  --color-pine: var(--pine);
+  --color-snow: var(--snow);
+  --color-santa: var(--santa);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -278,13 +156,16 @@
   --color-sidebar-ring: var(--sidebar-ring);
 
   --font-sans: Montserrat, sans-serif;
-  --font-mono: Fira Code, monospace;
+  --font-mono: "Fira Code", monospace;
   --font-serif: Cinzel, serif;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 
   --shadow-2xs: var(--shadow-2xs);
   --shadow-xs: var(--shadow-xs);
@@ -301,18 +182,7 @@
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
-  --radius: 0.625rem;
   --spacing: var(--spacing);
-  --letter-spacing: var(--letter-spacing);
-  --shadow-offset-y: var(--shadow-offset-y);
-  --shadow-offset-x: var(--shadow-offset-x);
-  --shadow-spread: var(--shadow-spread);
-  --shadow-blur: var(--shadow-blur);
-  --shadow-opacity: var(--shadow-opacity);
-  --color-shadow-color: var(--shadow-color);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
 @layer base {
@@ -322,24 +192,90 @@
   body {
     @apply bg-background text-foreground;
     letter-spacing: var(--tracking-normal);
+    min-height: 100vh;
+    background-image: radial-gradient(
+      circle at 50% 0%,
+      color-mix(in oklch, var(--santa) 55%, transparent),
+      transparent 70%
+    );
+    background-attachment: fixed;
   }
 }
 
+/* =============================================
+   SNOWFALL: add <div class="snowfall" /> once
+============================================= */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white 50%, transparent 51%),
+    radial-gradient(
+      3px 3px at 90px 110px,
+      rgb(255 255 255 / 0.8) 50%,
+      transparent 51%
+    ),
+    radial-gradient(1.5px 1.5px at 160px 60px, white 50%, transparent 51%),
+    radial-gradient(
+      2px 2px at 130px 180px,
+      rgb(255 255 255 / 0.6) 50%,
+      transparent 51%
+    );
+  background-size: 200px 200px;
+  opacity: 0.45;
+  animation: snow 12s linear infinite;
+}
+
+@keyframes snow {
+  to {
+    background-position:
+      0 200px,
+      0 200px,
+      0 200px,
+      0 200px;
+  }
+}
+
+/* Candy cane stripe, e.g. a top bar */
+.candy-cane {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--santa) 0 10px,
+    var(--snow) 10px 20px
+  );
+}
+
+/* Gold glow for featured cards and wins */
+.glow-gold {
+  box-shadow:
+    0 0 0 1px var(--gold),
+    0 0 24px -4px color-mix(in oklch, var(--gold) 60%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    animation: none;
+  }
+}
+
+/* =============================================
+   UTILITIES / ANIMATIONS
+============================================= */
 .perspective {
   perspective: 1000px;
 }
-
 .transform-style-preserve-3d {
   transform-style: preserve-3d;
 }
-
 .backface-hidden {
   backface-visibility: hidden;
 }
-
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
+
 @keyframes bloom {
   0% {
     transform: scale(0.5);
@@ -353,69 +289,10 @@
     transform: scale(1);
   }
 }
-
 .animate-bloom {
   animation: bloom 0.6s ease-out;
 }
-@keyframes bloom {
-  0% {
-    transform: scale(0.5);
-    opacity: 0;
-  }
-  60% {
-    transform: scale(1.15);
-    opacity: 1;
-  }
-  100% {
-    transform: scale(1);
-  }
-}
 
-.animate-bloom {
-  animation: bloom 0.6s ease-out;
-}
-/* override default toast */
-/* Toast container */
-.Toastify__toast {
-  width: 320px;
-  padding: 16px;
-  border-radius: var(--radius-lg);
-
-  background: var(--color-card);
-  color: var(--color-card-foreground);
-
-  border: 1px solid var(--color-border);
-  box-shadow: var(--shadow-lg);
-
-  font-family: var(--font-sans);
-  font-size: 14px;
-}
-
-/* body text */
-.Toastify__toast-body {
-  padding: 0;
-  margin: 0;
-}
-
-/* success */
-.Toastify__toast--success {
-  border-left: 4px solid var(--color-primary);
-}
-
-/* error */
-.Toastify__toast--error {
-  border-left: 4px solid var(--color-destructive);
-}
-
-/* progress bar */
-.Toastify__progress-bar {
-  background: var(--color-primary);
-}
-
-/* close button */
-.Toastify__close-button {
-  color: var(--color-muted-foreground);
-}
 @keyframes winPop {
   0% {
     transform: scale(0.85);
@@ -446,4 +323,35 @@
   100% {
     transform: translateX(0);
   }
+}
+
+/* =============================================
+   TOASTS
+============================================= */
+.Toastify__toast {
+  width: 320px;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--popover);
+  color: var(--popover-foreground);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+.Toastify__toast-body {
+  padding: 0;
+  margin: 0;
+}
+.Toastify__toast--success {
+  border-left: 4px solid var(--success);
+}
+.Toastify__toast--error {
+  border-left: 4px solid var(--destructive);
+}
+.Toastify__progress-bar {
+  background: var(--gold);
+}
+.Toastify__close-button {
+  color: var(--muted-foreground);
 }
